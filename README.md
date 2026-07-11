@@ -1,8 +1,9 @@
 # Polaris
 
-Polaris is an open-source roadmap planning application for product and engineering teams. Plan releases, prioritize feature requests under epics, track capacity and effort, and optionally sync with [Easy Redmine](https://www.easyredmine.com/) (or Redmine).
+> **Frozen MIT snapshot — not maintained.**  
+> This repository exists as a clean, licensed export for internal use. It is not promoted or supported as a public product. Active development stays in private repositories.
 
-**Repository:** [github.com/ovanderkraaij/polaris](https://github.com/ovanderkraaij/polaris) (initial publish)
+Polaris is a roadmap planning application for product and engineering teams. Plan releases, prioritize feature requests under epics, track capacity and effort, and optionally sync with [Easy Redmine](https://www.easyredmine.com/) (or Redmine).
 
 **Issue hierarchy:** Epic → Feature Request → Issue (no level above Epic).
 
