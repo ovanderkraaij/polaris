@@ -1,0 +1,302 @@
+{
+  "releases": [
+    {
+      "id": "demo-release-automotive",
+      "title": "2026.1",
+      "initiatives": [
+        {
+          "createdAt": "2026-07-11T17:29:49.636Z",
+          "id": "87e613c5-79e5-4474-881c-166409d087cf",
+          "type": "initiative",
+          "title": "Connected EV platform",
+          "trackerTitle": "Connected EV platform",
+          "trackerStatus": "new",
+          "trackerType": "Epic",
+          "jiraTitle": "Connected EV platform",
+          "jiraStatus": "new",
+          "jiraType": "Epic",
+          "link": "801",
+          "candidate": false,
+          "description": "<p>Fleet operators and EV product teams need one connected platform for telematics, battery diagnostics, and secure vehicle software updates—not siloed dealer tools and ad hoc spreadsheets.</p><p>This initiative delivers the core connected-car services that every downstream cabin and mobile experience can build on.</p>",
+          "marketValue": {
+            "total": 150,
+            "breakdown": {
+              "evidence_importance": 3,
+              "product_impact": 3,
+              "organization_importance": 3,
+              "buying": 1,
+              "using": 1,
+              "vision": 1,
+              "competition": 1,
+              "strategic_pin_override": 0
+            }
+          },
+          "domains": [
+            "telematics"
+          ],
+          "status": 0,
+          "statusIndex": 0,
+          "kanban": "",
+          "plan": "",
+          "assignee": "",
+          "resources": [],
+          "drivers": [],
+          "productManagers": [],
+          "budget": 0,
+          "budgetId": "",
+          "budgetIndex": 0,
+          "spent": 0,
+          "remaining": 0,
+          "effort": 0,
+          "bFrontEnd": 0,
+          "bBackEnd": 0,
+          "teams": [
+            "vehicle-platform"
+          ],
+          "themes": [
+            "vehicle-platform"
+          ],
+          "revenue": 0,
+          "commercial": false,
+          "pitch": "",
+          "bc": "",
+          "dependency_visible": false,
+          "dependencies": [],
+          "businessObjectives": [
+            {
+              "issueKey": "8011",
+              "id": "8011",
+              "releaseId": "",
+              "deliveredInRelease": false,
+              "showOnRoadmap": true,
+              "rTitle": "Fleet battery health dashboard",
+              "rSummary": "Fleet battery health dashboard",
+              "summary": "Fleet battery health dashboard",
+              "description": "<p>Fleet managers need to spot battery degradation and unusual range patterns before vehicles fail on route—not after a dealer pulls a manual diagnostic report.</p><p>That need shows up in <strong>weekly fleet reviews</strong>, <strong>warranty investigations</strong>, and <strong>seasonal range planning</strong> when temperature swings move faster than spreadsheet models.</p><p>We want a <strong>fleet battery health dashboard</strong> with trend lines, alert thresholds, and vehicle drill-down fed by live telematics—replacing CSV merges and brittle scripts.</p><p><strong>Urgency:</strong> 2026 fleet renewals depend on proactive health reporting.</p><p><strong>Evidence:</strong> Connected EV platform initiative; mock customer advisory feedback.</p>",
+              "marketValue": 8,
+              "storyPoints": 0,
+              "bFrontEnd": 0,
+              "bBackEnd": 0,
+              "themes": [],
+              "drivers": [],
+              "planningItemType": "featureRequest",
+              "initiativeLink": "801",
+              "initiativeTitle": "Connected EV platform",
+              "fixedVersionName": "2026.1"
+            },
+            {
+              "issueKey": "8012",
+              "id": "8012",
+              "releaseId": "",
+              "deliveredInRelease": false,
+              "showOnRoadmap": true,
+              "rTitle": "Scheduled over-the-air firmware updates",
+              "rSummary": "Scheduled over-the-air firmware updates",
+              "summary": "Scheduled over-the-air firmware updates",
+              "description": "<p>Vehicle software teams need to ship ECU fixes over the air on a predictable schedule—without every security patch turning into a dealer visit.</p><p>That peaks during <strong>security releases</strong>, <strong>seasonal preconditioning fixes</strong>, and <strong>post-recall remediation</strong> when coverage and audit trails matter.</p><p>We want <strong>scheduled OTA campaigns</strong> with eligibility by model, region, and VIN cohort, plus install success metrics and rollback—not ad hoc batches and USB fallbacks.</p><p><strong>Urgency:</strong> Regulatory disclosure requires auditable OTA history for the next model year.</p><p><strong>Evidence:</strong> Connected EV platform initiative; mock release post-mortem.</p>",
+              "marketValue": 7,
+              "storyPoints": 0,
+              "bFrontEnd": 0,
+              "bBackEnd": 0,
+              "themes": [],
+              "drivers": [],
+              "planningItemType": "featureRequest",
+              "initiativeLink": "801",
+              "initiativeTitle": "Connected EV platform",
+              "fixedVersionName": "2026.1"
+            }
+          ],
+          "businessObjectivesFetched": true,
+          "tickets": [],
+          "ticketsFetched": true,
+          "linkedBOs": [],
+          "deliveredInRelease": true,
+          "tags": [
+            "vehicle-platform",
+            "connected-car",
+            "ev"
+          ],
+          "labels": [
+            "vehicle-platform",
+            "connected-car",
+            "ev"
+          ],
+          "labelsFetched": true,
+          "drives": [],
+          "trackerUpdatedOn": "2026-07-11T17:29:49.636Z",
+          "planningItems": [
+            {
+              "type": "featureRequest",
+              "id": 8011,
+              "epicId": 801,
+              "title": "Fleet battery health dashboard",
+              "businessValue": 8,
+              "storyPoints": 0,
+              "status": "new"
+            },
+            {
+              "type": "featureRequest",
+              "id": 8012,
+              "epicId": 801,
+              "title": "Scheduled over-the-air firmware updates",
+              "businessValue": 7,
+              "storyPoints": 0,
+              "status": "new"
+            }
+          ],
+          "planningItemsFetched": true
+        },
+        {
+          "createdAt": "2026-07-11T17:29:49.643Z",
+          "id": "a481d265-45fb-42b5-a76d-4c7f85a7ba2d",
+          "type": "initiative",
+          "title": "In-car experience refresh",
+          "trackerTitle": "In-car experience refresh",
+          "trackerStatus": "new",
+          "trackerType": "Epic",
+          "jiraTitle": "In-car experience refresh",
+          "jiraStatus": "new",
+          "jiraType": "Epic",
+          "link": "802",
+          "candidate": false,
+          "description": "<p>Drivers and dealers expect modern in-cabin software: fast boot times, voice control, and seamless phone integration across model lines.</p><p>This initiative refreshes the head-unit experience so new models feel consistent and upgradable without replacing hardware every cycle.</p>",
+          "marketValue": {
+            "total": 110,
+            "breakdown": {
+              "evidence_importance": 3,
+              "product_impact": 3,
+              "organization_importance": 3,
+              "buying": 1,
+              "using": 1,
+              "vision": 1,
+              "competition": 1,
+              "strategic_pin_override": 0
+            }
+          },
+          "domains": [
+            "infotainment"
+          ],
+          "status": 0,
+          "statusIndex": 0,
+          "kanban": "",
+          "plan": "",
+          "assignee": "",
+          "resources": [],
+          "drivers": [],
+          "productManagers": [],
+          "budget": 0,
+          "budgetId": "",
+          "budgetIndex": 0,
+          "spent": 0,
+          "remaining": 0,
+          "effort": 0,
+          "bFrontEnd": 0,
+          "bBackEnd": 0,
+          "teams": [
+            "vehicle-platform"
+          ],
+          "themes": [
+            "in-cabin-experience"
+          ],
+          "revenue": 0,
+          "commercial": false,
+          "pitch": "",
+          "bc": "",
+          "dependency_visible": false,
+          "dependencies": [],
+          "businessObjectives": [
+            {
+              "issueKey": "8021",
+              "id": "8021",
+              "releaseId": "",
+              "deliveredInRelease": false,
+              "showOnRoadmap": true,
+              "rTitle": "Voice control for climate and navigation",
+              "rSummary": "Voice control for climate and navigation",
+              "summary": "Voice control for climate and navigation",
+              "description": "<p>Drivers expect to warm the cabin and reroute navigation without taking hands off the wheel—especially on mid-range trims that cannot rely on a phone mount workaround.</p><p>That comes up on <strong>cold starts</strong>, <strong>mid-trip destination changes</strong>, and when passengers ask for comfort tweaks while the driver is in traffic.</p><p>We want <strong>voice control for climate and navigation</strong> with clear confirmation and undo—not buried touchscreen menus.</p><p><strong>Urgency:</strong> Next model-year showroom demos need voice parity with segment leaders.</p><p><strong>Evidence:</strong> In-car experience refresh initiative; mock dealer feedback.</p>",
+              "marketValue": 6,
+              "storyPoints": 0,
+              "bFrontEnd": 0,
+              "bBackEnd": 0,
+              "themes": [],
+              "drivers": [],
+              "planningItemType": "featureRequest",
+              "initiativeLink": "802",
+              "initiativeTitle": "In-car experience refresh",
+              "fixedVersionName": "2026.1"
+            },
+            {
+              "issueKey": "8022",
+              "id": "8022",
+              "releaseId": "",
+              "deliveredInRelease": false,
+              "showOnRoadmap": true,
+              "rTitle": "Wireless smartphone mirroring for legacy head units",
+              "rSummary": "Wireless smartphone mirroring for legacy head units",
+              "summary": "Wireless smartphone mirroring for legacy head units",
+              "description": "<p>Owners of last-generation head units still depend on fraying USB cables for maps and music while newer rivals offer wireless pairing out of the box.</p><p>That friction hits <strong>daily commutes</strong>, <strong>family handovers</strong>, and <strong>certified pre-owned</strong> buyers evaluating whether to keep an older vehicle.</p><p>We want <strong>supported wireless smartphone mirroring</strong> on eligible legacy units—with a published compatibility list and guided setup—not unofficial dongles that break after phone OS updates.</p><p><strong>Urgency:</strong> Certified pre-owned launch targets three extra years of ownership per vehicle.</p><p><strong>Evidence:</strong> In-car experience refresh initiative; mock support trend on USB mirroring failures.</p>",
+              "marketValue": 5,
+              "storyPoints": 0,
+              "bFrontEnd": 0,
+              "bBackEnd": 0,
+              "themes": [],
+              "drivers": [],
+              "planningItemType": "featureRequest",
+              "initiativeLink": "802",
+              "initiativeTitle": "In-car experience refresh",
+              "fixedVersionName": "2026.1"
+            }
+          ],
+          "businessObjectivesFetched": true,
+          "tickets": [],
+          "ticketsFetched": true,
+          "linkedBOs": [],
+          "deliveredInRelease": true,
+          "tags": [
+            "in-cabin-experience",
+            "infotainment",
+            "connected-car"
+          ],
+          "labels": [
+            "in-cabin-experience",
+            "infotainment",
+            "connected-car"
+          ],
+          "labelsFetched": true,
+          "drives": [],
+          "trackerUpdatedOn": "2026-07-11T17:29:49.643Z",
+          "planningItems": [
+            {
+              "type": "featureRequest",
+              "id": 8021,
+              "epicId": 802,
+              "title": "Voice control for climate and navigation",
+              "businessValue": 6,
+              "storyPoints": 0,
+              "status": "new"
+            },
+            {
+              "type": "featureRequest",
+              "id": 8022,
+              "epicId": 802,
+              "title": "Wireless smartphone mirroring for legacy head units",
+              "businessValue": 5,
+              "storyPoints": 0,
+              "status": "new"
+            }
+          ],
+          "planningItemsFetched": true
+        }
+      ]
+    }
+  ],
+  "productManagers": [
+    "RIYA",
+    "MARC"
+  ],
+  "labels": {
+    "items": [],
+    "lastUpdate": "1970-01-01T00:00:00.000Z"
+  }
+}

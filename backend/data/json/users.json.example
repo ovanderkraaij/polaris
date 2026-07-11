@@ -1,0 +1,32 @@
+[
+  {
+    "username": "john",
+    "password": "polaris",
+    "role": "admin",
+    "name": "John Doe"
+  },
+  {
+    "username": "chr",
+    "password": "polaris",
+    "role": "pm",
+    "name": "Chris R"
+  },
+  {
+    "username": "sifi",
+    "password": "polaris",
+    "role": "po",
+    "name": "Sifi"
+  },
+  {
+    "username": "tch",
+    "password": "polaris",
+    "role": "director",
+    "name": "TCH"
+  },
+  {
+    "username": "dev1",
+    "password": "polaris",
+    "role": "other",
+    "name": "Developer One"
+  }
+]

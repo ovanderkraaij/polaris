@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    volumes:
+      # Mount persistent data and production env when running prod compose locally.
+      - ./data/json:/app/data/json
+      - ./data/public:/app/data/public
+      - ./secrets/backend.env.production:/app/.env.production:ro
+    ports:
+      - "3000:3000"
+    extra_hosts:
+          - "host.docker.internal:172.17.0.1"
+    environment:
+      - NODE_ENV=production
+
+  frontend:
+    build:
+      context: ./frontend
+      target: prod
+    ports:
+      - "5173:80"
+    environment:
+      - NODE_ENV=production
+    depends_on:
+      - backend

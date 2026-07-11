@@ -1,0 +1,24 @@
+{
+  "slug": "scheduled-ota-firmware-updates",
+  "parentEpicSlug": "connected-ev-platform",
+  "subject": "Scheduled over-the-air firmware updates",
+  "businessValue": 7,
+  "status": "new",
+  "criteria": {
+    "who": "Vehicle software release managers and regional service leads",
+    "problem": "Critical ECU fixes require dealer visits because OTA campaigns are manual and poorly targeted",
+    "context": "Security patches, winter preconditioning fixes, and post-recall software remediation",
+    "frequency": "Monthly release trains; emergency patches several times per year",
+    "requester": "Connected services / vehicle software organization",
+    "currentToday": "Engineers build one-off OTA batches with unclear eligibility rules and little rollback visibility",
+    "workaround": "Dealer appointments and USB updates for vehicles missed by a campaign",
+    "pain": "Slow fix propagation, uneven fleet coverage, and support load from failed installs",
+    "outcome": "Release managers schedule OTA campaigns by model, region, and VIN cohort with clear success metrics and rollback",
+    "urgency": "Upcoming regulatory software disclosure requires auditable OTA history"
+  },
+  "evidence": [
+    { "type": "planning", "text": "Connected EV platform — secure update path" },
+    { "type": "internal", "text": "Mock post-mortem: manual OTA batch delayed winter fix by three weeks" }
+  ],
+  "description": "Vehicle software teams need to ship ECU fixes over the air on a predictable schedule—without every security patch turning into a dealer visit.\n\nThat peaks during *security releases*, *seasonal preconditioning fixes*, and *post-recall remediation* when coverage and audit trails matter.\n\nWe want *scheduled OTA campaigns* with eligibility by model, region, and VIN cohort, plus install success metrics and rollback—not ad hoc batches and USB fallbacks.\n\n*Urgency:* Regulatory disclosure requires auditable OTA history for the next model year.\n\n*Evidence:* Connected EV platform initiative; mock release post-mortem."
+}

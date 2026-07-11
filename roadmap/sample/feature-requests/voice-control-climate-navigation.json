@@ -1,0 +1,24 @@
+{
+  "slug": "voice-control-climate-navigation",
+  "parentEpicSlug": "incar-experience-refresh",
+  "subject": "Voice control for climate and navigation",
+  "businessValue": 6,
+  "status": "new",
+  "criteria": {
+    "who": "Drivers in mid-range trims who expect hands-free control without premium assistant subscriptions",
+    "problem": "Climate and navigation still require touchscreen taps that distract drivers and feel dated next to competitor cabins",
+    "context": "Cold-start warm-up, mid-route destination changes, and passenger adjustments while driving",
+    "frequency": "Several times per trip for daily commuters",
+    "requester": "In-car experience program; dealer demo feedback",
+    "currentToday": "Voice only handles phone calls; climate and nav need menu diving",
+    "workaround": "Drivers use phone assistants mounted on vents—unsafe and inconsistent",
+    "pain": "Poor demo scores, distraction risk, and brand perception gap on non-premium trims",
+    "outcome": "Drivers change temperature, fan, and navigation destinations by voice with confirmation and undo",
+    "urgency": "Next model-year showroom demos require parity with segment leaders"
+  },
+  "evidence": [
+    { "type": "planning", "text": "In-car experience refresh — voice-first interaction" },
+    { "type": "marketing", "text": "Mock dealer walkthrough — voice climate called out as gap" }
+  ],
+  "description": "Drivers expect to warm the cabin and reroute navigation without taking hands off the wheel—especially on mid-range trims that cannot rely on a phone mount workaround.\n\nThat comes up on *cold starts*, *mid-trip destination changes*, and when passengers ask for comfort tweaks while the driver is in traffic.\n\nWe want *voice control for climate and navigation* with clear confirmation and undo—not buried touchscreen menus.\n\n*Urgency:* Next model-year showroom demos need voice parity with segment leaders.\n\n*Evidence:* In-car experience refresh initiative; mock dealer feedback."
+}

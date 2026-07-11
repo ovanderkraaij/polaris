@@ -1,0 +1,6 @@
+Polaris
+
+Open-source roadmap planning for product and engineering teams.
+
+Third-party components are used under their respective licenses; see package
+dependencies in backend/package.json and frontend/package.json.

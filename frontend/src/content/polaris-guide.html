@@ -1,0 +1,227 @@
+<div class="polaris-guide text-gray-800">
+  <header class="mb-8 pb-6 border-b border-gray-200">
+    <div class="flex items-center gap-3 mb-3">
+      <img src="/images/polaris.png" alt="" class="w-8 h-8" width="32" height="32" />
+      <h1 class="text-2xl font-bold tracking-tight">Polaris guide</h1>
+    </div>
+    <p class="text-sm text-gray-600 max-w-3xl leading-relaxed">
+      Polaris is a portfolio roadmap planner: plan releases, prioritize feature requests under epics,
+      track capacity and effort, and sync with Easy 8. Open the <strong>☰ navigation menu</strong> in the
+      top toolbar to switch views — each view focuses on one part of that workflow.
+    </p>
+  </header>
+
+  <section class="mb-8">
+    <h2 class="text-xs font-bold uppercase tracking-wide mb-3" style="color: var(--app-color)">Toolbar</h2>
+    <ul class="text-sm text-gray-700 space-y-2 list-disc list-inside">
+      <li><strong>☰ Menu</strong> — open the view list (Roadmap Planning, Gantt, Budget, …).</li>
+      <li><strong>Filter</strong> — on planning and roadmap tabs, open the filter panel (themes, teams, domains, saved filters).</li>
+      <li><strong>Dependencies</strong> — on Roadmap Planning and Epic Lifecycle, toggle dependency lines between epics.</li>
+      <li><strong>View name</strong> — shows the active view next to the menu.</li>
+      <li><strong>+</strong> — on Roadmap Planning (admin / PM / PO), create a new epic.</li>
+      <li><strong>Avatars</strong> — who else is online; collaboration is live on the planning board.</li>
+    </ul>
+  </section>
+
+  <section class="mb-8">
+    <h2 class="text-xs font-bold uppercase tracking-wide mb-3" style="color: var(--app-color)">Terminology</h2>
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-lg border border-gray-200 bg-gray-50 p-4">
+        <div class="flex items-center gap-2 mb-2">
+          <img src="/images/epic.png" alt="" class="w-5 h-5" width="20" height="20" />
+          <span class="font-semibold text-sm">Epic</span>
+        </div>
+        <p class="text-xs text-gray-600 leading-relaxed">Roadmap anchor per release — budget, teams, themes, and lifecycle status.</p>
+      </div>
+      <div class="rounded-lg border border-gray-200 bg-gray-50 p-4">
+        <div class="flex items-center gap-2 mb-2">
+          <img src="/images/new_feature.png" alt="" class="w-5 h-5" width="20" height="20" />
+          <span class="font-semibold text-sm">Feature request</span>
+        </div>
+        <p class="text-xs text-gray-600 leading-relaxed">Scope under an epic. Drag between <strong>Prioritized</strong> and <strong>Inbox</strong> per release on Roadmap Planning.</p>
+      </div>
+      <div class="rounded-lg border border-gray-200 bg-gray-50 p-4">
+        <div class="flex items-center gap-2 mb-2">
+          <img src="/images/task.png" alt="" class="w-5 h-5" width="20" height="20" />
+          <span class="font-semibold text-sm">Issue</span>
+        </div>
+        <p class="text-xs text-gray-600 leading-relaxed">Execution work in Easy 8. When an FR has a linked issue, planning shows the issue only.</p>
+      </div>
+      <div class="rounded-lg border border-gray-200 bg-gray-50 p-4">
+        <div class="flex items-center gap-2 mb-2">
+          <img src="/images/polaris.png" alt="" class="w-5 h-5" width="20" height="20" />
+          <span class="font-semibold text-sm">Release</span>
+        </div>
+        <p class="text-xs text-gray-600 leading-relaxed">A product version column (e.g. 2.7, 2.8). Epics and priorities are scoped to a release.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-8">
+    <h2 class="text-xs font-bold uppercase tracking-wide mb-4" style="color: var(--app-color)">Views</h2>
+    <div class="space-y-4">
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Roadmap Planning">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50 flex items-center justify-between">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Roadmap Planning</h3>
+          <span class="text-xs text-gray-500">Primary workspace</span>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Release columns with epics and their feature requests. This is where you commit scope for each version.</p>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 ml-1">
+            <li>Drag feature requests between <strong>Prioritized</strong> and <strong>Inbox</strong> per epic and release.</li>
+            <li>Epic cards show capacity, teams, and effort rolled up from Prioritized items.</li>
+            <li>Use the release refresh control to pull new FRs from Easy 8 and refresh spent time.</li>
+            <li>Filters (themes, teams, domains, …) narrow what you see without changing saved data.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Gantt">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Gantt</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Release timeline with epics and feature requests on a calendar. Expand releases, adjust in/out dates, and inspect cross-release placement.</p>
+          <p class="text-xs text-gray-600">Tree and chart panes scroll together; resize the label column by dragging the divider.</p>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Epic Lifecycle">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Epic Lifecycle</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Kanban of epics (and local candidates) across portfolio maturity stages — from early ideas through delivery.</p>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 ml-1">
+            <li><strong>Pitch 1 / Pitch 2</strong> — track ideas you are shaping before they land on a release.</li>
+            <li><strong>PI planning</strong> — epics scoped for an upcoming release (overlaps conceptually with Roadmap Planning).</li>
+            <li><strong>In delivery</strong> — active build and release prep.</li>
+            <li>Drag cards between columns to update lifecycle status; changes sync across release mirrors of the same epic.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Budget">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Budget</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Budget allocation view across epics and releases. Compare planned budget to spent effort where data is available.</p>
+          <p class="text-xs text-gray-600">Open the filter panel from the toolbar when this tab or Roadmap Planning is active.</p>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Capacity">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Capacity</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Team capacity and resource plans per release. See how planned epic effort compares to available capacity.</p>
+          <p class="text-xs text-gray-600">Resource plans and team assignments are configured here and referenced on the planning board.</p>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Commercial Roadmap">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Commercial Roadmap</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Customer-facing roadmap view grouped for commercial discussions — themes, value, and timing without internal planning detail.</p>
+          <p class="text-xs text-gray-600">Use <strong>Download</strong> at the bottom to export a PNG snapshot for presentations.</p>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Theme Roadmap">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Theme Roadmap</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Portfolio grouped by commercial theme (digital orchestration, engagement &amp; reach, launch &amp; scale, platform).</p>
+          <p class="text-xs text-gray-600">Themes come from the Easy 8 Theme custom field on epics and feature requests.</p>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="PI Planning">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">PI Planning</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Program increment board: backlog, team rows, sprint assignments, objectives, risks, and dependency timeline for a release.</p>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 ml-1">
+            <li>Drag feature requests and risks between backlog, teams, and ROAM columns.</li>
+            <li>Resize panels and toggle columns; layout prefs are saved per user.</li>
+            <li>Live cursors when several planners work on the same PI.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Effort">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Effort</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Spent time breakdown for a selected epic: epic own time, feature requests, and execution issues (tasks, bugs, …).</p>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 ml-1">
+            <li>Data is loaded from Easy 8 time entries (cached; use refresh to update).</li>
+            <li>Planned FE/BE on Roadmap Planning comes from Prioritized — effort tab shows actuals.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Easy 8">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Easy 8</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Portfolio backlog mirror: epics and feature requests in the Easy 8 project that are not yet on the Polaris roadmap.</p>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 ml-1">
+            <li><strong>Import</strong> adds an epic to the first release column; then open Roadmap Planning to prioritize FRs.</li>
+            <li><strong>Re-import</strong> merges new feature requests into existing roadmap copies.</li>
+            <li>Epics already on the roadmap show as imported; expand rows to preview FR descriptions.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Tools">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Tools</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700 space-y-2">
+          <p>Utilities alongside the roadmap:</p>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 ml-1">
+            <li><strong>Features</strong> — AI-assisted feature request intake for the portfolio.</li>
+            <li><strong>Market value</strong> — theoretical epic score for pitch preparation.</li>
+            <li><strong>Templates</strong> — downloadable pitch packs and process documents.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="rounded-lg border border-gray-200 shadow-sm overflow-hidden" data-guide-tab="Guide">
+        <div class="px-5 py-3 border-b border-gray-100 bg-gray-50">
+          <h3 class="font-bold text-sm uppercase tracking-wide">Guide</h3>
+        </div>
+        <div class="px-5 py-4 text-sm text-gray-700">
+          <p>This page. View visibility depends on your role (admin, PM, PO, director, or read-only).</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="mb-4">
+    <h2 class="text-xs font-bold uppercase tracking-wide mb-3" style="color: var(--app-color)">Typical workflow</h2>
+    <ol class="text-sm text-gray-700 space-y-2 list-decimal list-inside">
+      <li>Pick epics from <strong>Easy 8</strong> and import them onto a release.</li>
+      <li>On <strong>Roadmap Planning</strong>, move feature requests to Prioritized and assign teams / effort.</li>
+      <li>Use <strong>PI Planning</strong> for sprint-level team assignment when preparing a program increment.</li>
+      <li>Use <strong>Capacity</strong> and <strong>Budget</strong> to sanity-check the plan.</li>
+      <li>Track dates on <strong>Gantt</strong>; monitor <strong>Effort</strong> spent vs plan as delivery progresses.</li>
+      <li>Export <strong>Theme</strong> or <strong>Commercial</strong> roadmaps for stakeholders.</li>
+    </ol>
+  </section>
+
+  <footer class="pt-4 border-t border-gray-200 text-xs text-gray-500">
+    Changes autosave to the Polaris roadmap store. Easy 8 remains the source of truth for issue titles, statuses, and time logged.
+  </footer>
+</div>

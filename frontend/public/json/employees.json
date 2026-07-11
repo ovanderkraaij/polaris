@@ -1,0 +1,13 @@
+{
+  "developers": [
+    "LUIS", "AFN", "JOD", "DGL", "IFTE", "JLA", "KGR", "LMD", "JRA", "AWI",
+    "KKR", "PVO", "MBA", "PES", "BVG", "JEM", "MAS", "NNE", "GNO", "PCY",
+    "MFJ", "ERMA", "BAR", "JUH", "BM", "KWA", "RUNE", "KHU", "JEB", "LTJ",
+    "HUDD", "NAH", "SAAR", "CN", "ANRU", "REG", "BL", "HOJ", "MITO", "MGR",
+    "AFM", "MOP", "OP", "HM", "VAC", "MN", "CJA", "CML", "PS", "PKB", "HKN",
+    "LCH", "MOHO", "MFE", "SAHO"
+  ],
+  "productManagers": [
+    "CHR", "JAL", "JWT", "MAB"
+  ]
+}

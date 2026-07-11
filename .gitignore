@@ -1,0 +1,27 @@
+/.idea/
+/frontend/.idea/
+.claude/
+
+# Secrets and local env (never commit)
+backend/.env.development.local
+backend/.env.production
+backend/.env.staging
+frontend/.env
+frontend/.env.production
+frontend/.env.staging
+secrets/
+pm2/ecosystem.config.js
+node_modules
+backend/data/collab/*.db
+backend/data/collab/*.db-*
+backend/.docs-cookie
+*.bak
+.DS_Store
+DockerDesktop/
+
+# Gradle cache (legacy local runs)
+.gradle/
+
+# Frontend build output
+/frontend/dist/
+backend/data/json/filters/filters.user.*.json

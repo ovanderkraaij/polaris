@@ -1,0 +1,20 @@
+{
+  "templates": [
+    {
+      "id": "pitch",
+      "name": "Pitch deck",
+      "description": "PowerPoint template for Product Board Pitch 1 (Explore) and Pitch 2 (Proceed).",
+      "filename": "pitch.potx",
+      "format": "PowerPoint",
+      "extension": ".potx"
+    },
+    {
+      "id": "business-case",
+      "name": "Business case",
+      "description": "Excel workbook for revenue, cost, and ROI assumptions to support pitch and board decisions.",
+      "filename": "business_case.xlsx",
+      "format": "Excel",
+      "extension": ".xlsx"
+    }
+  ]
+}

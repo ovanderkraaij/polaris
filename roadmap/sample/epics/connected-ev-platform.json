@@ -1,0 +1,10 @@
+{
+  "slug": "connected-ev-platform",
+  "subject": "Connected EV platform",
+  "labels": ["vehicle-platform", "connected-car", "ev"],
+  "roadmap": {
+    "theme": "vehicle-platform",
+    "program": "telematics"
+  },
+  "description": "Fleet operators and EV product teams need one connected platform for telematics, battery diagnostics, and secure vehicle software updates—not siloed dealer tools and ad hoc spreadsheets.\n\nThis initiative delivers the core connected-car services that every downstream cabin and mobile experience can build on."
+}

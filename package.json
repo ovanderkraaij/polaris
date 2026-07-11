@@ -1,0 +1,28 @@
+{
+  "name": "polaris-roadmap-planner",
+  "private": true,
+  "engines": {
+    "node": ">=24.18.0"
+  },
+  "scripts": {
+    "lint": "eslint backend frontend",
+    "lint:fix": "eslint backend frontend --fix",
+    "format": "prettier --write \"backend/**/*.{js,json}\" \"frontend/src/**/*.{js,ts,vue,css}\"",
+    "format:check": "prettier --check \"backend/**/*.{js,json}\" \"frontend/src/**/*.{js,ts,vue,css}\""
+  },
+  "dependencies": {
+    "chart.js": "^4.4.9",
+    "dotenv-flow": "^4.1.0",
+    "vue-chartjs": "^5.3.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.6.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-vue": "^10.9.2",
+    "globals": "^17.6.0",
+    "prettier": "^3.9.4",
+    "typescript-eslint": "^8.61.1",
+    "vue-eslint-parser": "^10.4.1"
+  }
+}

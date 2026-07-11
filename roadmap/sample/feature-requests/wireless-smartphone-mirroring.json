@@ -1,0 +1,24 @@
+{
+  "slug": "wireless-smartphone-mirroring",
+  "parentEpicSlug": "incar-experience-refresh",
+  "subject": "Wireless smartphone mirroring for legacy head units",
+  "businessValue": 5,
+  "status": "new",
+  "criteria": {
+    "who": "Owners of previous-generation models with wired-only phone projection",
+    "problem": "Cable clutter and flaky USB ports make phone integration feel broken compared with newer rivals",
+    "context": "Daily commutes, rental handovers, and shared-family vehicles",
+    "frequency": "Every trip for owners who rely on phone maps and music",
+    "requester": "After-sales retention; used-car certification program",
+    "currentToday": "Wired projection only; wireless adapter kits are unofficial and unsupported",
+    "workaround": "Third-party dongles with no warranty path when they fail after an OS update",
+    "pain": "Support tickets, poor retention scores, and trade-in pressure toward competitors",
+    "outcome": "Supported wireless mirroring on eligible legacy head units with clear compatibility list and setup flow",
+    "urgency": "Certified pre-owned program launch targets owners keeping vehicles three extra years"
+  },
+  "evidence": [
+    { "type": "planning", "text": "In-car experience refresh — extend life of installed base" },
+    { "type": "support", "text": "Mock support theme: USB port wear and mirroring dropouts" }
+  ],
+  "description": "Owners of last-generation head units still depend on fraying USB cables for maps and music while newer rivals offer wireless pairing out of the box.\n\nThat friction hits *daily commutes*, *family handovers*, and *certified pre-owned* buyers evaluating whether to keep an older vehicle.\n\nWe want *supported wireless smartphone mirroring* on eligible legacy units—with a published compatibility list and guided setup—not unofficial dongles that break after phone OS updates.\n\n*Urgency:* Certified pre-owned launch targets three extra years of ownership per vehicle.\n\n*Evidence:* In-car experience refresh initiative; mock support trend on USB mirroring failures."
+}

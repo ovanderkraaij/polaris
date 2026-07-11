@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                DEFAULT: 'var(--app-color)',
+                hover: 'var(--app-color-hover)',
+              },
+            },
+            accentColor: {
+              brand: 'var(--app-color)',
+            },
+          },
+        },
+      };
+    </script>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+            rel="stylesheet"
+    />
+    <link rel="icon" href="/images/polaris.png">
+    <title>Polaris</title>
+</head>
+<style>
+    :root {
+        --app-color: #BC0106;
+        --app-color-hover: #9f0105;
+    }
+    html, body {
+        font-family: 'Poppins', sans-serif;
+    }
+</style>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leader-line/1.0.7/leader-line.min.js"></script>
+</body>
+</html>

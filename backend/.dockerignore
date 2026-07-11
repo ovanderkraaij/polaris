@@ -1,0 +1,23 @@
+# Dependencies are reinstalled inside the image
+node_modules
+npm-debug.log*
+.DS_Store
+*.log
+
+# Never bake local secrets / env into the image (prod config comes from k8s)
+.env
+.env.*
+!.env.example
+.docs-cookie
+
+# Runtime state (the collab SQLite op-log lives on the persistent volume)
+data/collab/*.db
+data/collab/*.db-*
+
+# VCS / editor / build noise
+.git
+.gitignore
+.idea
+build
+Dockerfile
+.dockerignore

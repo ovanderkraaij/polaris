@@ -1,0 +1,24 @@
+{
+  "slug": "fleet-battery-health-dashboard",
+  "parentEpicSlug": "connected-ev-platform",
+  "subject": "Fleet battery health dashboard",
+  "businessValue": 8,
+  "status": "new",
+  "criteria": {
+    "who": "Fleet managers and after-sales analysts monitoring EV vans and service vehicles",
+    "problem": "Battery degradation and range anomalies are spotted too late because data lives in disconnected dealer exports",
+    "context": "Weekly fleet reviews, warranty investigations, and winter range planning",
+    "frequency": "Weekly for active fleets; daily during heat-wave or cold-snap operations",
+    "requester": "Connected services product line; fleet customer advisory board",
+    "currentToday": "Analysts merge CSV exports from telematics vendors and dealer systems by hand",
+    "workaround": "Spreadsheet models and one-off scripts that break when vehicle firmware changes",
+    "pain": "Missed early warnings, expensive roadside events, and slow warranty decisions",
+    "outcome": "Fleet managers see state-of-health trends, alerts, and vehicle-level drill-down in one dashboard fed by live telematics",
+    "urgency": "2026 fleet contracts require proactive battery reporting before renewal negotiations"
+  },
+  "evidence": [
+    { "type": "planning", "text": "Connected EV platform epic — fleet visibility pillar" },
+    { "type": "customer", "text": "Mock fleet operator workshop note — battery reporting top ask" }
+  ],
+  "description": "Fleet managers need to spot battery degradation and unusual range patterns before vehicles fail on route—not after a dealer pulls a manual diagnostic report.\n\nThat need shows up in *weekly fleet reviews*, *warranty investigations*, and *seasonal range planning* when temperature swings move faster than spreadsheet models.\n\nWe want a *fleet battery health dashboard* with trend lines, alert thresholds, and vehicle drill-down fed by live telematics—replacing CSV merges and brittle scripts.\n\n*Urgency:* 2026 fleet renewals depend on proactive health reporting.\n\n*Evidence:* Connected EV platform initiative; mock customer advisory feedback."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 801,
+    "tracker": "epic",
+    "subject": "Connected EV platform",
+    "description": "Fleet operators and EV product teams need one connected platform for telematics, battery diagnostics, and secure vehicle software updates—not siloed dealer tools and ad hoc spreadsheets.",
+    "status": "open",
+    "parentId": null,
+    "businessValue": null,
+    "labels": ["vehicle-platform", "connected-car", "ev", "on-roadmap"]
+  },
+  {
+    "id": 802,
+    "tracker": "epic",
+    "subject": "In-car experience refresh",
+    "description": "Drivers and dealers expect modern in-cabin software: fast boot times, voice control, and seamless phone integration across model lines.",
+    "status": "open",
+    "parentId": null,
+    "businessValue": null,
+    "labels": ["in-cabin-experience", "infotainment", "connected-car", "on-roadmap"]
+  },
+  {
+    "id": 803,
+    "tracker": "epic",
+    "subject": "Dealer service appointment portal",
+    "description": "Regional dealers and service advisors need a single portal for appointment booking, loaner coordination, and repair status—replacing phone tag and legacy DMS screens.",
+    "status": "open",
+    "parentId": null,
+    "businessValue": null,
+    "labels": ["customer-engagement", "dealer"]
+  },
+  {
+    "tracker": "featureRequest",
+    "id": 8011,
+    "parentId": 801,
+    "subject": "Fleet battery health dashboard",
+    "description": "## Use case / problem\n\n- **Who needs this:** Fleet managers and after-sales analysts monitoring EV vans and service vehicles.\n- **What problem are they trying to solve:** Battery degradation and range anomalies are spotted too late because telematics data lives in disconnected dealer exports.\n- **In what workflow/context, when does it happen:** Weekly fleet reviews, warranty investigations, and winter range planning.\n\n**How frequent is this needed, how often does it happen?**\n\nWeekly for active fleets; daily during extreme weather operations.\n\n## Requester / source\n\n- **Source:** Connected services product line; fleet customer advisory board (mock).\n- **Customer signal:** Battery reporting raised as top priority in mock fleet workshop.\n\n## Current situation\n\n- **How is it handled today, if at all:** Analysts merge CSV exports from telematics vendors and dealer systems by hand.\n- **What is the workaround or pain:** Spreadsheet models break when firmware changes; roadside events are caught too late.\n\n## Expected outcome\n\n- **Desired result (not technical design):** Fleet managers see state-of-health trends, alerts, and vehicle drill-down in one dashboard fed by live telematics.\n\nPlease provide the technical solution, just the desired result.\n\n## Urgency / dependency\n\n- **Timing:** 2026 fleet contract renewals require proactive battery reporting.\n\n## Evidence\n\n- Polaris mock FR #8011 tied to epic “Connected EV platform”.\n- Mock fleet operator workshop note.",
+    "status": "new",
+    "businessValue": 8,
+    "labels": ["connected-car", "ev", "on-roadmap"]
+  },
+  {
+    "tracker": "featureRequest",
+    "id": 8012,
+    "parentId": 801,
+    "subject": "Scheduled over-the-air firmware updates",
+    "description": "## Use case / problem\n\n- **Who needs this:** Vehicle software release managers and regional service leads.\n- **What problem are they trying to solve:** Critical ECU fixes still require dealer visits because OTA campaigns are manual and poorly targeted.\n- **In what workflow/context, when does it happen:** Security patches, seasonal preconditioning fixes, and post-recall software remediation.\n\n**How frequent is this needed, how often does it happen?**\n\nMonthly release trains; emergency patches several times per year.\n\n## Requester / source\n\n- **Source:** Internal product team (connected vehicle software).\n- **Customer signal:** Mock post-mortem on delayed winter fix after manual OTA batch.\n\n## Current situation\n\n- **How is it handled today, if at all:** Engineers build one-off OTA batches with unclear eligibility rules.\n- **What is the workaround or pain:** Dealer USB updates for missed vehicles; slow fix propagation.\n\n## Expected outcome\n\n- **Desired result (not technical design):** Release managers schedule OTA campaigns by model, region, and VIN cohort with success metrics and rollback.\n\nPlease provide the technical solution, just the desired result.\n\n## Urgency / dependency\n\n- Regulatory software disclosure requires auditable OTA history for the next model year.\n\n## Evidence\n\n- Polaris mock FR #8012.\n- Epic: Connected EV platform.",
+    "status": "new",
+    "businessValue": 7,
+    "labels": ["connected-car", "on-roadmap"]
+  },
+  {
+    "tracker": "featureRequest",
+    "id": 8021,
+    "parentId": 802,
+    "subject": "Voice control for climate and navigation",
+    "description": "## Use case / problem\n\n- **Who needs this:** Drivers in mid-range trims who expect hands-free control without premium assistant subscriptions.\n- **What problem are they trying to solve:** Climate and navigation still require touchscreen taps that distract drivers.\n- **In what workflow/context, when does it happen:** Cold-start warm-up, mid-route destination changes, and passenger adjustments while driving.\n\n**How frequent is this needed, how often does it happen?**\n\nSeveral times per trip for daily commuters.\n\n## Requester / source\n\n- **Source:** In-car experience program; dealer demo feedback (mock).\n- **Customer signal:** Voice climate gap noted in mock showroom walkthrough.\n\n## Current situation\n\n- **How is it handled today, if at all:** Voice handles phone calls only; climate and nav need menu diving.\n- **What is the workaround or pain:** Drivers mount phones on vents—unsafe and inconsistent.\n\n## Expected outcome\n\n- **Desired result (not technical design):** Drivers change temperature, fan, and navigation destinations by voice with confirmation and undo.\n\nPlease provide the technical solution, just the desired result.\n\n## Urgency / dependency\n\n- Next model-year showroom demos require voice parity with segment leaders.\n\n## Evidence\n\n- Polaris mock FR #8021.\n- Epic: In-car experience refresh.",
+    "status": "new",
+    "businessValue": 6,
+    "labels": ["infotainment", "on-roadmap"]
+  },
+  {
+    "tracker": "featureRequest",
+    "id": 8022,
+    "parentId": 802,
+    "subject": "Wireless smartphone mirroring for legacy head units",
+    "description": "## Use case / problem\n\n- **Who needs this:** Owners of previous-generation models with wired-only phone projection.\n- **What problem are they trying to solve:** Cable clutter and flaky USB ports make phone integration feel broken.\n- **In what workflow/context, when does it happen:** Daily commutes, rental handovers, and shared-family vehicles.\n\n**How frequent is this needed, how often does it happen?**\n\nEvery trip for owners who rely on phone maps and music.\n\n## Requester / source\n\n- **Source:** After-sales retention; certified pre-owned program (mock).\n- **Customer signal:** USB mirroring dropouts trending in mock support data.\n\n## Current situation\n\n- **How is it handled today, if at all:** Wired projection only; unofficial wireless dongles void warranty paths.\n- **What is the workaround or pain:** Support tickets and trade-in pressure toward competitors with wireless pairing.\n\n## Expected outcome\n\n- **Desired result (not technical design):** Supported wireless mirroring on eligible legacy head units with compatibility list and guided setup.\n\nPlease provide the technical solution, just the desired result.\n\n## Urgency / dependency\n\n- Certified pre-owned launch targets three extra years of ownership per vehicle.\n\n## Evidence\n\n- Polaris mock FR #8022.\n- Epic: In-car experience refresh.",
+    "status": "new",
+    "businessValue": 5,
+    "labels": ["infotainment", "on-roadmap"]
+  },
+  {
+    "tracker": "featureRequest",
+    "id": 9001,
+    "parentId": null,
+    "subject": "Mobile app remote preconditioning",
+    "description": "## Use case / problem\n\n- **Who needs this:** EV owners in cold climates who charge overnight at home.\n- **What problem are they trying to solve:** Cabin and battery preconditioning from the phone app is unreliable and lacks schedule presets.\n- **In what workflow/context, when does it happen:** Winter mornings before commute departure.\n\n**How frequent is this needed, how often does it happen?**\n\nDaily during winter months for affected owners.\n\n## Requester / source\n\n- **Source:** Internal stakeholder intake (mock).\n- **Customer signal:** App store reviews mention failed remote start in cold weather.\n\n## Current situation\n\n- **How is it handled today, if at all:** Owners manually warm the car while plugged in or idling against policy.\n- **What is the workaround or pain:** Range loss, comfort complaints, and support calls on failed app sessions.\n\n## Expected outcome\n\n- **Desired result (not technical design):** Reliable scheduled preconditioning from the mobile app with clear success feedback.\n\nPlease provide the technical solution, just the desired result.\n\n## Urgency / dependency\n\n- No hard deadline — prioritize with connected services PI.\n\n## Evidence\n\n- Mock intake FR #9001 (unlinked portfolio item).",
+    "status": "new",
+    "businessValue": 6,
+    "labels": ["connected-car", "ev"]
+  },
+  {
+    "tracker": "featureRequest",
+    "id": 9002,
+    "parentId": null,
+    "subject": "Exportable service history for fleet audits",
+    "description": "## Use case / problem\n\n- **Who needs this:** Fleet compliance leads and lease return inspectors.\n- **What problem are they trying to solve:** Service records are scattered across dealer DMS exports with no standard audit bundle.\n- **In what workflow/context, when does it happen:** End-of-lease inspections and annual compliance reviews.\n\n**How frequent is this needed, how often does it happen?**\n\nQuarterly for large fleets; ad-hoc before lease returns.\n\n## Requester / source\n\n- **Source:** External customer request (mock intake).\n- **Customer signal:** Audit preparation cited as multi-day effort in mock Q1 review.\n\n## Current situation\n\n- **How is it handled today, if at all:** Manual PDF collection from each dealer visited.\n- **What is the workaround or pain:** Incomplete trails and last-minute scramble before inspections.\n\n## Expected outcome\n\n- **Desired result (not technical design):** One exportable service history per VIN for auditors and lease partners.\n\nPlease provide the technical solution, just the desired result.\n\n## Urgency / dependency\n\n- Align with dealer portal initiative when scheduled.\n\n## Evidence\n\n- Mock intake FR #9002 (unlinked portfolio item).",
+    "status": "new",
+    "businessValue": 5,
+    "labels": ["dealer"]
+  }
+]

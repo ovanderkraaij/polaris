@@ -1,0 +1,5 @@
+# Copy to backend/.docs-cookie after signing in via Azure (OAuth2 Proxy).
+# Paste ONE line: the full Cookie request header from DevTools → Network → index.html
+#
+# Example shape (values are fake):
+# _oauth2_proxy=abc123; _oauth2_proxy_csrf=def456

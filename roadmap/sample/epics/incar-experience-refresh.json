@@ -1,0 +1,10 @@
+{
+  "slug": "incar-experience-refresh",
+  "subject": "In-car experience refresh",
+  "labels": ["in-cabin-experience", "infotainment", "connected-car"],
+  "roadmap": {
+    "theme": "in-cabin-experience",
+    "program": "infotainment"
+  },
+  "description": "Drivers and dealers expect modern in-cabin software: fast boot times, voice control, and seamless phone integration across model lines.\n\nThis initiative refreshes the head-unit experience so new models feel consistent and upgradable without replacing hardware every cycle."
+}
